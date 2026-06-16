@@ -1,0 +1,4 @@
+pypdf>=3.0.0
+pypdfium2>=4.0.0
+easyocr>=1.7.0
+Pillow>=9.0.0
